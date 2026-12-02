@@ -1,0 +1,26 @@
+# PlatformIO & VS Code
+.pio/
+.vscode/
+
+# STM32CubeMX / Makefile / IDE build outputs
+build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.map
+*.list
+mx.scratch
+
+# Proteus temporary & backup files
+*.pdsbak
+*.DBK
+Last Loaded *.pdsprj
+Backup Of *.pdsprj
+
+# OS & PDF report exclusion (최종 보고서 업로드 방지)
+.DS_Store
+Thumbs.db
+*.pdf
