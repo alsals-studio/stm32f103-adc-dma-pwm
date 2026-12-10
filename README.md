@@ -7,6 +7,9 @@
 
 ARM Cortex-M3 기반 **NUCLEO-F103RB** 보드를 활용하여 **20 kHz 고주파 PWM 액추에이터 제어**, **TIM3 트리거 기반 1 kHz 다중 채널 ADC-DMA 샘플링**, **과부하·비상 정지(E-STOP) 안전 래치(Safety Latch)**, 그리고 **USART2(115200 bps) 실시간 상태 모니터링 및 복귀 제어**를 구현한 임베디드 시스템 프로젝트입니다.
 
+* **시연 동영상 (YouTube):** [▶ 시뮬레이션 및 실보드(NUCLEO-F103RB + AD2) 구동 시연 영상 보기](https://www.youtube.com/shorts/KvCdsCbJN44)
+* **대상 보드 및 계측기:** STMicroelectronics NUCLEO-F103RB, Digilent Analog Discovery 2, WaveForms
+
 ---
 
 ## 📌 주요 기능 (Key Features)
